@@ -1,0 +1,14 @@
+# Виртуальное окружение и тяжёлые зависимости
+.venv/
+venv/
+
+# Логи и кэш
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+
+# Локальные секреты
+.env
+*_token.txt
+.github_token
